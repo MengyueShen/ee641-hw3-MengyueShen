@@ -1,5 +1,6 @@
 # EE 641 - HW3 Starter Code
-
+Full name: MengyueShen
+email: mengyues@usc.edu
 ## Assignment: Attention Mechanisms and Transformers
 
 This starter code provides the structure for implementing multi-head attention and exploring positional encoding strategies.
